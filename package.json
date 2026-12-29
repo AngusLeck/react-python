@@ -1,7 +1,7 @@
 {
   "name": "react-python",
   "version": "0.1.0",
-  "homepage": "https://angusleck.github.io/react-python",
+  "homepage": "https://risk.angusdutta.com",
   "private": false,
   "dependencies": {
     "@testing-library/jest-dom": "^5.16.5",

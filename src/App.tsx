@@ -2,12 +2,16 @@ import "./App.css";
 import { PythonProvider } from "react-py";
 import { Form } from "./ui";
 
+// Served with the site, because the version on PyPI (0.0.5) gets the odds wrong:
+// https://github.com/AngusLeck/risk/issues/1
+const riskCalculator = `${window.location.origin}${process.env.PUBLIC_URL}/riskcalculator-0.0.6-py3-none-any.whl`;
+
 function App() {
   return (
     <div className="App">
       <header className="App-header">
         <PythonProvider
-          packages={{ official: ["micropip"], micropip: ["riskCalculator"] }}
+          packages={{ official: ["micropip"], micropip: [riskCalculator] }}
         >
           <Form
             script={{
